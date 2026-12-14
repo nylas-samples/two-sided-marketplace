@@ -21,7 +21,7 @@
     "nodemon": "^2.0.19"
   },
   "dependencies": {
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "body-parser": "^1.15.2",
     "cors": "^2.8.5",
     "dotenv": "^16.0.3",
@@ -30,7 +30,7 @@
     "mkdirp": "^1.0.4",
     "nylas": "^7.2.1",
     "request": "^2.74.0",
-    "sqlite3": "5.1.6",
+    "sqlite3": "6.0.1",
     "stream-chat": "^8.6.0",
     "uuid": "^8.3.2"
   }
