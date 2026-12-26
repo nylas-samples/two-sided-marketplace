@@ -26,12 +26,12 @@
     "cors": "^2.8.5",
     "dotenv": "^16.0.3",
     "express": "^4.14.0",
-    "getstream": "^8.1.2",
+    "getstream": "^8.15.2",
     "mkdirp": "^1.0.4",
     "nylas": "^7.2.1",
     "request": "^2.74.0",
     "sqlite3": "5.1.6",
-    "stream-chat": "^8.6.0",
+    "stream-chat": "^8.61.0",
     "uuid": "^8.3.2"
   }
 }
